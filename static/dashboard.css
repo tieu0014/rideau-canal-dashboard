@@ -210,11 +210,28 @@ h1 {
   letter-spacing: 0.5px;
   color: #91a29e;
 }
-.kpi.highlight {
-  background: #282b26;
-  border-color: #58533b;
+.kpi.unknown {
+  background: #575c3a;
+  border-color: #ffe771;
+  color: #ffe771;
 }
-.kpi.highlight strong {
+.kpi.unknown strong {
+  color: var(--mint);
+}
+.kpi.safe {
+  background: #24492a;
+  border-color: #509460;
+  color: #4bda6c;
+}
+.kpi.safe strong {
+  color: var(--mint);
+}
+.kpi.unsafe {
+  background: #442727;
+  border-color: #af2c2c;
+  color:#ec3434;
+}
+.kpi.unsafe strong {
   color: var(--gold);
 }
 .panel {
