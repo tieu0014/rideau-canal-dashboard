@@ -1,6 +1,11 @@
 1. **Overview**
-   - Dashboard features
-   - Technologies used
+   - Real-time updates
+   - Charts and visualizations in the form of feeds
+   - Safety status indicators
+   - flask==3.0.3
+   - flask-cors==4.0.1
+   - gunicorn==22.0.0
+   - azure-cosmos==4.17.1
 
 2. **Prerequisites**
    - python
