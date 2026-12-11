@@ -19,16 +19,18 @@
    $env:COSMOSDB_KEY = 'PASTE-YOUR-KEY-HERE'
    ```
 7. **API Endpoints**
-   - `"/api/events"` Return sensor data and counts for the dashboard's thirty second polling.
+   - `"/api/events"` Return sensor data and counts for the dashboard's thirty second polling. args include location and statistic type.
      - example `"GET /api/events?limit=50&sensor_id=nac_sensor&statistic_id=avg_ice HTTP/1.1" 200 -`
    - `"/"` Serve the live analytics dashboard.
      
 8. **Deployment to Azure App Service**
-   - Step-by-step deployment guide
-   - Configuration settings
+   - Create App Service
+   - Python 3.12
+   - Set environment variables `COSMOSDB_URL` `COSMOSDB_KEY`
+   - Deploy App from GitHub
 9. **Dashboard Features**
    - Real-time updates
-   - Charts and visualizations
+   - Charts and visualizations in the form of feeds
    - Safety status indicators
 10. **Troubleshooting**
-   - Common issues and fixes
+   - Ensure environment variables `COSMOSDB_URL` `COSMOSDB_KEY` are set
